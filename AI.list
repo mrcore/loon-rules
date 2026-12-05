@@ -4,7 +4,7 @@
 #!homepage=https://github.com/mrcore/loon-rules
 #!raw-url=https://raw.githubusercontent.com/mrcore/loon-rules/main/AI.list
 #!tag=AI, GeoSite
-#!support=289
+#!support=291
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-ru
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/cloudflare
@@ -278,6 +278,7 @@ DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
 DOMAIN-SUFFIX,opencode.ai
@@ -300,6 +301,7 @@ DOMAIN-SUFFIX,robotext.io
 DOMAIN-SUFFIX,rugpt.io
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
