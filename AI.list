@@ -4,7 +4,7 @@
 #!homepage=https://github.com/mrcore/loon-rules
 #!raw-url=https://raw.githubusercontent.com/mrcore/loon-rules/main/AI.list
 #!tag=AI, GeoSite
-#!support=291
+#!support=293
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-ru
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/cloudflare
@@ -295,6 +295,8 @@ DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,polza.ai
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,r2.dev
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,robotext.io
