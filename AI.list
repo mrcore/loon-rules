@@ -4,7 +4,7 @@
 #!homepage=https://github.com/mrcore/loon-rules
 #!raw-url=https://raw.githubusercontent.com/mrcore/loon-rules/main/AI.list
 #!tag=AI, GeoSite
-#!support=306
+#!support=311
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-ru
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/cloudflare
@@ -90,6 +90,7 @@ DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,argotunnel.com
 DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,browser.run
 DOMAIN-SUFFIX,cerebras.ai
 DOMAIN-SUFFIX,cf-china.info
@@ -260,7 +261,9 @@ DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.app
 DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,magnific.com
 DOMAIN-SUFFIX,makersuite.google.com
@@ -330,6 +333,8 @@ DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,udio.com
 DOMAIN-SUFFIX,undetectable.ai
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,videodelivery.net
 DOMAIN-SUFFIX,warp.plus
