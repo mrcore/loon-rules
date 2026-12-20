@@ -4,7 +4,7 @@
 #!homepage=https://github.com/mrcore/loon-rules
 #!raw-url=https://raw.githubusercontent.com/mrcore/loon-rules/main/AI.list
 #!tag=AI, GeoSite
-#!support=311
+#!support=312
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-ru
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/cloudflare
@@ -253,6 +253,7 @@ DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,kvantora.ai
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
